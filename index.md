@@ -18,4 +18,3 @@ I really enjoyed this lab, specifically part 2. I personally enjoy playing card 
 Lab 8:
 I enjoyed part 2 of this lab. This was one of my favorite labs because it was the first time I got practice with loops. In this lab I was able to practice with while loops, for loops, and do-while loops. I really enjoyed being able to learn more about the different types of loops since it is something that would be very helpful and beneficial in the future.
 
-#
